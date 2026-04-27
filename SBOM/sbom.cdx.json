@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.gnu.org/software/mtools/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "mtools",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "mtools"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.0.49-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "f9d9c1dd4e588bb946f74cfd82bc999bf3684934bbc6a0623697b8e3ada2dd99"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "0cf0076404b65a9f6d3de2be559fc20cd4a604bdd653ec9b60f65c9f7b28a294"
+        }
+      ],
+      "purl": "pkg:rpm/mtools@4.0.49-1",
+      "type": "library",
+      "version": "4.0.49-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "10cd1111da87bf2400a380c1639a6cba8bfb937a24f9c51f5f88d393ae5f6f76"
+        }
+      ],
+      "name": "mtools-4.0.49.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://ftp.gnu.org/gnu/mtools/mtools-4.0.49.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "mtools-4.0.49.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "344056aa20cd9158c677374c050b11cc66f7dab3112d5df5b4d991573ff4dad7"
+        }
+      ],
+      "name": "mtools-3.9.6-config.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/mtools/raw/rawhide/f/mtools-3.9.6-config.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "mtools-3.9.6-config.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.gnu.org/software/mtools/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "mtools",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "mtools"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.0.49-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "f9d9c1dd4e588bb946f74cfd82bc999bf3684934bbc6a0623697b8e3ada2dd99"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "0cf0076404b65a9f6d3de2be559fc20cd4a604bdd653ec9b60f65c9f7b28a294"
+        }
+      ],
+      "purl": "pkg:rpm/mtools@4.0.49-1",
+      "type": "library",
+      "version": "4.0.49-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

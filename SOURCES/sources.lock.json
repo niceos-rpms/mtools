@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 1,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "mtools-4.0.49.tar.gz",
+      "gost12": "49d21e56bf9a1756a9220145f2ce32063a655f5154b80f40b1b6c2f4ce282263",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "mtools-4.0.49.tar.gz",
+      "remote_url": "https://ftp.gnu.org/gnu/mtools/mtools-4.0.49.tar.gz",
+      "sha256": "10cd1111da87bf2400a380c1639a6cba8bfb937a24f9c51f5f88d393ae5f6f76",
+      "size": 569054,
+      "token": "https://ftp.gnu.org/gnu/mtools/mtools-4.0.49.tar.gz",
+      "wanted": "mtools-4.0.49.tar.gz"
+    },
+    {
+      "dst_name": "mtools-3.9.6-config.patch",
+      "gost12": "b3b70cf0f2393d197aa6f08471c9a48027aec554b06df0d0c0db07593922c510",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "mtools-3.9.6-config.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/mtools/raw/rawhide/f/mtools-3.9.6-config.patch",
+      "sha256": "344056aa20cd9158c677374c050b11cc66f7dab3112d5df5b4d991573ff4dad7",
+      "size": 662,
+      "token": "https://src.fedoraproject.org/rpms/mtools/raw/rawhide/f/mtools-3.9.6-config.patch",
+      "wanted": "mtools-3.9.6-config.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "mtools",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "4.0.49-1",
+    "name": "mtools",
+    "release": "1",
+    "version": "4.0.49"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "mtools.spec",
+    "gost12": "3bffbc94115a27e5b98bb637b0d1336d8b5f7640e6b62e922e3d251895258ef8",
+    "preprocessed_sha256": "c408e80e5408e121ab1c920d2e3712e474bbf22f81f8d996aafaef580ddd0c0f",
+    "sha256": "f9d9c1dd4e588bb946f74cfd82bc999bf3684934bbc6a0623697b8e3ada2dd99"
+  }
+}
